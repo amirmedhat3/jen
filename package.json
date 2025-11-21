@@ -1,0 +1,14 @@
+{
+  "name": "amir-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app using Express and ES Modules",
+  "main": "app.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
